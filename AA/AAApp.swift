@@ -11,7 +11,7 @@ import SwiftUI
 struct AAApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomepageView()
         }
     }
 }
